@@ -5,7 +5,7 @@
 export function normalizarChave(v: string): string {
   return v.trim().toLowerCase().replace(/[\s.-]/g, '');
 }
-export type VereditoChave = 'igual' | 'trocada' | 'incompleta';
+type VereditoChave = 'igual' | 'trocada' | 'incompleta';
 export interface ResultadoChave { veredito: VereditoChave; titulo: string; detalhe: string; posicaoDivergencia: number | null; }
 export function compararChave(copiada: string, colada: string): ResultadoChave {
   const a = normalizarChave(copiada ?? ''); const b = normalizarChave(colada ?? '');
