@@ -100,7 +100,7 @@ try {
   // 3. Checklist de resposta e relatório de prova.
   await page.getByText(/Checklist de resposta/).first().waitFor({ timeout: 20000 });
   await page.getByRole('button', { name: 'Relatório de prova' }).click();
-  await page.getByText(/relatório de prova de auditoria/).first().waitFor({ timeout: 20000 });
+  await page.getByText(/relatório de prova de conferencia/).first().waitFor({ timeout: 20000 });
   await page.waitForTimeout(500);
 } catch (error) {
   addFinding('console-check', 'error', `Falha na interação: ${error}`);
